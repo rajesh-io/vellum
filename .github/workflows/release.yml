@@ -55,14 +55,14 @@ jobs:
 
       - name: Decode optional release keystore
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          VELLUM_KEYSTORE_BASE64: ${{ secrets.VELLUM_KEYSTORE_BASE64 }}
         run: |
-          if [ -n "$KEYSTORE_BASE64" ]; then
-            echo "$KEYSTORE_BASE64" | base64 --decode > "${RUNNER_TEMP}/release.keystore"
-            echo "KEYSTORE_PATH=${RUNNER_TEMP}/release.keystore" >> "$GITHUB_ENV"
+          if [ -n "$VELLUM_KEYSTORE_BASE64" ]; then
+            echo "$VELLUM_KEYSTORE_BASE64" | base64 --decode > "${RUNNER_TEMP}/release.keystore"
+            echo "VELLUM_KEYSTORE_PATH=${RUNNER_TEMP}/release.keystore" >> "$GITHUB_ENV"
             echo "SIGNING_MODE=release" >> "$GITHUB_ENV"
           else
-            echo "No KEYSTORE_BASE64 secret configured; falling back to debug keystore signing for testing."
+            echo "No VELLUM_KEYSTORE_BASE64 secret configured; falling back to debug keystore signing for testing."
             echo "SIGNING_MODE=debug-test" >> "$GITHUB_ENV"
           fi
 
@@ -71,9 +71,9 @@ jobs:
 
       - name: Build R8-minified release APK
         env:
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          VELLUM_KEYSTORE_PASSWORD: ${{ secrets.VELLUM_KEYSTORE_PASSWORD }}
+          VELLUM_KEY_ALIAS: ${{ secrets.VELLUM_KEY_ALIAS }}
+          VELLUM_KEY_PASSWORD: ${{ secrets.VELLUM_KEY_PASSWORD }}
         run: ./gradlew assembleRelease --no-daemon
 
       - name: Prepare APK and SHA-256 checksum

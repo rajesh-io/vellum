@@ -22,16 +22,16 @@ android {
         vectorDrawables.useSupportLibrary = true
     }
 
-    val keystorePath = System.getenv("KEYSTORE_PATH")
+    val keystorePath = System.getenv("VELLUM_KEYSTORE_PATH")
     val hasReleaseKeystore = !keystorePath.isNullOrBlank() && file(keystorePath).exists()
 
     signingConfigs {
         if (hasReleaseKeystore) {
             create("release") {
                 storeFile = file(keystorePath!!)
-                storePassword = System.getenv("KEYSTORE_PASSWORD")
-                keyAlias = System.getenv("KEY_ALIAS")
-                keyPassword = System.getenv("KEY_PASSWORD")
+                storePassword = System.getenv("VELLUM_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("VELLUM_KEY_ALIAS")
+                keyPassword = System.getenv("VELLUM_KEY_PASSWORD")
             }
         }
     }

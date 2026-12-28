@@ -12,7 +12,7 @@
 
 Push a version tag (`git tag v1.0.2 && git push origin v1.0.2`) or run **Release APK** manually via *Actions → Run workflow*. To sign with your own production keystore instead of the test debug key, add these repository secrets under *Settings → Secrets and variables → Actions*:
 
-`KEYSTORE_BASE64` · `KEYSTORE_PASSWORD` · `KEY_ALIAS` · `KEY_PASSWORD`
+`VELLUM_KEYSTORE_BASE64` · `VELLUM_KEYSTORE_PASSWORD` · `VELLUM_KEY_ALIAS` · `VELLUM_KEY_PASSWORD`
 
 ## Product Identity
 
