@@ -4,17 +4,24 @@
 
 ## Download APK
 
-- **[`vellum-v1.0.0.apk`](releases/vellum-v1.0.0.apk)** (4.7 MB · R8-minified · Android 8.0+ / API 26–36)
-  - SHA-256: `12e46122168bf78e3d314c0ec8c00dcd042cb82d6d02ca45e4bfb58e6b1bd785`
-  - Signed with the debug keystore for testing (replace with your own release keystore before Play Store distribution).
+- **Latest Releases (built automatically by GitHub Actions)**: [GitHub Releases](https://github.com/rajesh-io/vellum/releases) — download `vellum-<tag>.apk` and `SHA256SUMS.txt` directly from any release (`v1.0.1+`).
+- **Debug test builds**: Download the `vellum-debug-apk` artifact from any [Android CI](https://github.com/rajesh-io/vellum/actions/workflows/ci.yml) run.
+- **Legacy v1.0.0 direct file**: [`releases/vellum-v1.0.0.apk`](releases/vellum-v1.0.0.apk) (4.7 MB · SHA-256 `12e46122168bf78e3d314c0ec8c00dcd042cb82d6d02ca45e4bfb58e6b1bd785`).
+
+### Automated Releases & Optional Signing
+
+Push a version tag (`git tag v1.0.2 && git push origin v1.0.2`) or run **Release APK** manually via *Actions → Run workflow*. To sign with your own production keystore instead of the test debug key, add these repository secrets under *Settings → Secrets and variables → Actions*:
+
+`KEYSTORE_BASE64` · `KEYSTORE_PASSWORD` · `KEY_ALIAS` · `KEY_PASSWORD`
 
 ## Product Identity
 
 Inspired by fine printmaking, clothbound editions, and calm reading spaces:
+- **App Icon**: Sculpted interlocking ivory & terracotta Ribbon `V` with an illuminated colophon dot on warm obsidian (`ic_launcher_foreground.xml`), plus a dedicated dark-ink splash mark (`ic_splash_logo.xml`) and Material You monochrome layer (`ic_launcher_monochrome.xml`).
+  ![Vellum Icon Preview](docs/screenshots/00_app_icon.png)
 - **Bundled OFL Typography**: Literata (editorial headings & default reading face), Lora, EB Garamond, Atkinson Hyperlegible (low-vision accessible), Inter (crisp UI sans), and Source Sans 3.
 - **6 Surface & Reading Themes**: Light, Warm Paper / Warm White, Cream, Sepia, Dark, AMOLED pure black, plus 5 harmonious accent palettes (Terracotta, Forest, Ink Slate, Ochre, Plum) and optional Android 12+ Material You dynamic color.
 - **Adaptive Layouts**: Phone bottom navigation and tablet/landscape navigation rail with responsive 2–6 column book grids.
-- **Custom Geometric Launcher Icon**: Folded parchment V-folio with a terracotta bookmark notch (`ic_launcher_foreground.xml` + Material You monochrome layer).
 
 ## Key Features
 

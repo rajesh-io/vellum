@@ -1,19 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Left folded parchment plane forming geometric V-folio -->
+    <!-- Subtle geometric safe-zone inner border arc accent (ultra faint) -->
     <path
-        android:fillColor="#F5EFE3"
-        android:pathData="M29,31 L53,40 L53,79 L29,70 Z" />
-    <!-- Right folded parchment plane (slightly warmer rag shadow) -->
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:strokeWidth="0.6"
+        android:strokeColor="#14FAF4E8" />
+
+    <!-- Right ascending terracotta ribbon leg -->
+    <path android:pathData="M48,66 L65,30 L80,30 L58.4,75.4 C57.2,77.6 55.6,78.5 54,78.5 C52.4,78.5 50.8,77.6 49.6,75.4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="78"
+                android:startX="74"
+                android:startY="30"
+                android:type="linear">
+                <item android:color="#E57B59" android:offset="0" />
+                <item android:color="#C9593B" android:offset="0.55" />
+                <item android:color="#A23A22" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft fold crease shadow where the ivory wing overlaps the terracotta leg -->
     <path
-        android:fillColor="#DDD2BE"
-        android:pathData="M79,31 L55,40 L55,79 L79,70 Z" />
-    <!-- Terracotta editorial ribbon notch at the central fold -->
-    <path
-        android:fillColor="#C2634B"
-        android:pathData="M50,27 L58,27 L58,58 L54,53 L50,58 Z" />
+        android:fillColor="#3D000000"
+        android:pathData="M48,66 L58,45 L61.5,52.5 L51.5,73 Z" />
+
+    <!-- Left sculpted ivory parchment wing overlapping symmetrically at the apex -->
+    <path android:pathData="M28,30 L43,30 L59.4,64.8 L54.6,75.4 C53.8,77.2 52.8,78.2 51.6,78.2 C50.5,78.2 49.5,77.2 48.8,75.6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="78"
+                android:startX="32"
+                android:startY="30"
+                android:type="linear">
+                <item android:color="#FCF6EB" android:offset="0" />
+                <item android:color="#F0E6D4" android:offset="0.6" />
+                <item android:color="#D6C6AD" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Illuminated terracotta colophon dot centered in the V valley -->
+    <path android:pathData="M54,32.6 A3.7,3.7 0 1,1 53.99,32.6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="57"
+                android:endY="40"
+                android:startX="51"
+                android:startY="33"
+                android:type="linear">
+                <item android:color="#EC8564" android:offset="0" />
+                <item android:color="#C34E31" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
 </vector>

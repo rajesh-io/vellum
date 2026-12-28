@@ -16,10 +16,10 @@
 - **Accessible Reading Sans**: Atkinson Hyperlegible (Braille Institute, SIL OFL 1.1)
 - **UI & Utility Sans**: Inter (Rasmus Andersson, SIL OFL 1.1), Source Sans 3
 
-## Adaptive Launcher Icon Exploration
+## Adaptive Launcher Icon
 
-Three geometric concepts were explored:
-
-1. **Concept A — Monogram Serif "V" Spine**: A sculpted serif letterform carved into a solid square. Clean, though slightly less evocative of printed editions at 24dp.
-2. **Concept B — Stacked Folio Sheets**: Three offset parchment rectangles rotated 4°. Tactile, but loses clarity in Android monochrome tinting.
-3. **Concept C — Folded Leaf & Bookmark Notch (Selected)**: Two crisp geometric planes meeting at a calm central spine fold on deep espresso-charcoal (`#1C1917`), accented by a single terracotta ribbon notch (`#C2634B`). Highly recognizable down to 24dp, zero generic open-book clipart, and translates cleanly to Material You monochrome icons (`ic_launcher_monochrome.xml`).
+- **Preview**: ![Vellum App Icon](screenshots/00_app_icon.png)
+- **v1.0.1 Design — Sculpted Ribbon V + Illuminated Dot**: An architectural interlocking `V` rendered on deep espresso-obsidian (`#14110F`) with a soft warm-bronze radial spotlight (`#362A23`). The left leg sweeps cleanly in warm ivory parchment (`#FCF6EB` → `#D6C6AD`) over the right vermilion-terracotta ribbon leg (`#E57B59` → `#A23A22`) with a subtle fold crease shadow and a centered terracotta colophon dot.
+- **High-Contrast Splash Logo**: A matching dark-ink & terracotta vector (`ic_splash_logo.xml`) ensures crisp contrast on the Warm Paper (`#F6F1E7`) splash screen.
+- **Monochrome Layer**: `ic_launcher_monochrome.xml` translates cleanly into Android 13+ themed launchers.
+- **Earlier Concepts Explored**: Monogram Serif Spine, Stacked Folio Sheets, and Folded Leaf v1.0.0 (replaced in v1.0.1 for stronger visual depth and home-screen presence).
