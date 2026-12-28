@@ -2,6 +2,12 @@
 
 **Vellum** is a premium, offline-first, privacy-respecting Android EPUB 2 & EPUB 3 reader built with Kotlin, Jetpack Compose, Material 3 (with a custom editorial design system), Clean Architecture, Room, DataStore, Hilt, and **Readium Kotlin Toolkit 3.1.2**.
 
+## Download APK
+
+- **[`vellum-v1.0.0.apk`](releases/vellum-v1.0.0.apk)** (4.7 MB · R8-minified · Android 8.0+ / API 26–36)
+  - SHA-256: `12e46122168bf78e3d314c0ec8c00dcd042cb82d6d02ca45e4bfb58e6b1bd785`
+  - Signed with the debug keystore for testing (replace with your own release keystore before Play Store distribution).
+
 ## Product Identity
 
 Inspired by fine printmaking, clothbound editions, and calm reading spaces:
