@@ -19,7 +19,7 @@ media3 = "1.7.1"
 composeBom = "2025.06.01"
 navigationCompose = "2.9.2"
 
-hilt = "2.56.2"
+hilt = "2.61"
 hiltExt = "1.2.0"
 
 room = "2.7.2"
