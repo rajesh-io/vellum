@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left folded parchment plane forming geometric V-folio -->
+    <path
+        android:fillColor="#F5EFE3"
+        android:pathData="M29,31 L53,40 L53,79 L29,70 Z" />
+    <!-- Right folded parchment plane (slightly warmer rag shadow) -->
+    <path
+        android:fillColor="#DDD2BE"
+        android:pathData="M79,31 L55,40 L55,79 L79,70 Z" />
+    <!-- Terracotta editorial ribbon notch at the central fold -->
+    <path
+        android:fillColor="#C2634B"
+        android:pathData="M50,27 L58,27 L58,58 L54,53 L50,58 Z" />
+</vector>
