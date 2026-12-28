@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an improvement to reading, library management, customization, or accessibility
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What reading problem or workflow does this address?
+      placeholder: Describe the friction or gap you encountered.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      placeholder: How should this work while keeping Vellum calm, offline-first, and distraction-free?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Compatibility checks
+      options:
+        - label: This feature can work offline without mandatory accounts or cloud services.

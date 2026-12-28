@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & Compatibility Notes
+    url: https://github.com/rajesh-io/vellum/blob/main/docs/EPUB_COMPATIBILITY.md
+    about: Check current Readium compatibility notes, permissions rationale, and architecture docs.
+  - name: Security Vulnerability Report
+    url: https://github.com/rajesh-io/vellum/blob/main/SECURITY.md
+    about: Report archive or security vulnerabilities privately via GitHub Security Advisories.

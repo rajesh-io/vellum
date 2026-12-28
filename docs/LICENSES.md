@@ -1,4 +1,8 @@
-# Third-Party Licenses
+# Licenses
+
+**Vellum** is licensed under the [Apache License 2.0](../LICENSE) (`Copyright 2026 Rajesh Pradhan`).
+
+## Third-Party Libraries & Assets
 
 | Library / Asset | License | Purpose |
 |---|---|---|

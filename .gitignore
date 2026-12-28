@@ -12,4 +12,5 @@ captures/
 *.keystore
 keystore.properties
 app/release/
+releases/*.apk
 *.log

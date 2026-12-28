@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a crash, rendering issue, or unexpected behavior in Vellum
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! For security vulnerabilities, please use [SECURITY.md](../../SECURITY.md) instead of filing a public issue.
+  - type: input
+    id: app_version
+    attributes:
+      label: Vellum version
+      placeholder: e.g. v1.0.1
+    validations:
+      required: true
+  - type: input
+    id: device_android
+    attributes:
+      label: Device & Android version
+      placeholder: e.g. Pixel 8, Android 16 (API 36)
+    validations:
+      required: true
+  - type: dropdown
+    id: epub_type
+    attributes:
+      label: EPUB type (if book-related)
+      options:
+        - Not book-specific
+        - EPUB 2 (reflowable)
+        - EPUB 3 (reflowable)
+        - Fixed-layout EPUB
+        - RTL / CJK / Multilingual EPUB
+        - Unknown
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Tell us how to reproduce the issue step by step.
+      placeholder: |
+        1. Import ...
+        2. Open the book and ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs. actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs (optional)
+      description: Please avoid sharing copyrighted EPUB files. Redact any personal paths if sharing logs.
